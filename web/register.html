@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotel Customer Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>🏨Ceylon Kandyan Hotel Customer Registration</h2>
+    <form action="register.php" method="POST" class="form-card">
+
+      <label>Full Name</label>
+      <input type="text" name="fullname" placeholder="Enter your full name" required>
+
+      <label>Email</label>
+      <input type="email" name="email" placeholder="example@mail.com" required>
+
+      <label>Phone</label>
+      <input type="text" name="phone" placeholder="+94 77 123 4567" required>
+
+      <label>Check-in Date</label>
+      <input type="date" name="checkin" required>
+
+      <label>Check-out Date</label>
+      <input type="date" name="checkout" required>
+
+      <label>Room Number</label>
+      <input type="text" name="room_number" placeholder="e.g., 101" required>
+
+      <label>Bed Size</label>
+      <select name="bed_size" required>
+        <option value="">Select Bed Size</option>
+        <option value="Single">Single</option>
+        <option value="Double">Double</option>
+        <option value="King">King</option>
+      </select>
+
+      <label>Adults</label>
+      <input type="number" name="adults" min="1" value="1" required>
+
+      <label>Children</label>
+      <input type="number" name="children" min="0" value="0" required>
+
+      <label>Males</label>
+      <input type="number" name="males" min="0" value="1" required>
+
+      <label>Females</label>
+      <input type="number" name="females" min="0" value="0" required>
+
+      <button type="submit" class="btn">Register</button>
+    </form>
+  </div>
+</body>
+</html>
